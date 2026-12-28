@@ -1,0 +1,1 @@
+{"required":true,"package":"sk.klient.mixin","compatibilityLevel":"JAVA_25","client":["GlowMixin","XRayMixin","CameraMixin"],"injectors":{"defaultRequire":1}}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "klient",
+  "version": "${version}",
+  "name": "Klient",
+  "description": "Singleplayer utility klient",
+  "environment": "client",
+  "entrypoints": { "client": ["sk.klient.Klient"] },
+  "mixins": ["klient.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
